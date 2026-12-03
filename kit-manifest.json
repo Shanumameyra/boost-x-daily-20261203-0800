@@ -1,0 +1,78 @@
+{
+  "format": "agent-fun/kit/v1",
+  "competition": "boost-x-daily-20261203-0800",
+  "phase": "dev",
+  "bundle_sha256": "8e6977f60b0f149504e8a77241937468860e8ee37b4e0e66d92d0be1d7f1529e",
+  "dataset_sha256": null,
+  "harness_version": "harness@84cb7327425d573754bb8fdbba2b37490baf0a8ecc02dda7dc916369b4d2201a node v26.13.1",
+  "scorer_version": "scorer@ced0c70a718b2e4a48985e043023fa8ac35bf6fd8e79ede3702791c4183bb03c program@922e3e314c08a6bf67b339b4877b3ec611c75ec94a61a953afeba904ff1a8012",
+  "pricing_rev": "7fa8fb80b1616df3435339e8f4a0f38306edd0a74e4abab8953cb92ae17c6549",
+  "protocol": "agent-fun/program/v1",
+  "files": [
+    {
+      "path": "RULES.txt",
+      "sha256": "c115613b278e2c3a94c5a02e6c4dcd2363a4502dc953b3648bfc162402ebafa7",
+      "size": 116959
+    },
+    {
+      "path": "cli/makefun.mjs",
+      "sha256": "4a4febbc32c628eca3a954fa13ce7ab96482071baa2392d13ee46db76d82f3d8",
+      "size": 48277889
+    },
+    {
+      "path": "cli/site.json",
+      "sha256": "24c5afb0763ff96dd092a88869fee664366b444f1147e57527cc5fc1b54ab124",
+      "size": 35
+    },
+    {
+      "path": "competition.yaml",
+      "sha256": "7e9ad731ded2b397571f2b50b10f6210ae14659331c7f851a8d05d78bfa1ce14",
+      "size": 62906
+    },
+    {
+      "path": "harness/CODE.sha256",
+      "sha256": "738e83915de33165b0ff5cffeb50fa463b28f636c789d9575d916234f5d340bb",
+      "size": 21914
+    },
+    {
+      "path": "harness/SOURCES.sha256",
+      "sha256": "91c113b5000dc543eed42e7795a1f6ecee3ac1fb81de485cffe7bd5cefc37743",
+      "size": 21914
+    },
+    {
+      "path": "harness/harness-src.tar.gz",
+      "sha256": "d3bc7f0118a760eac8256ab075ad1119f197344b2992577b98a292f3bfa89357",
+      "size": 3415719
+    },
+    {
+      "path": "harness/harness-src.tar.gz.sha256",
+      "sha256": "cc051a5e54a5ce09b88aa2416bd1253ab0ad56bc2b49d34a5d94b5a7e5fc19bb",
+      "size": 85
+    },
+    {
+      "path": "starter/AGENT.md",
+      "sha256": "c82e9df21ece9a367c212515809cbb3f28c39266a91a094b82ce0d024f4610be",
+      "size": 13875
+    },
+    {
+      "path": "starter/LICENSE",
+      "sha256": "c31b3812c449f571742f26f51db65810331e15ca53b9ee492f739288da6c6d36",
+      "size": 1104
+    },
+    {
+      "path": "starter/POSTS.json",
+      "sha256": "4118e6b2555baae86cd2f7fb9f6a142fd7faa4b22a9db5f406c4440f9fa7b437",
+      "size": 50
+    },
+    {
+      "path": "starter/README.md",
+      "sha256": "541ddf94629499a63b8c3f00d13a240dc293950f918849b9fda68093a1d0e014",
+      "size": 10737
+    },
+    {
+      "path": "starter/main.ts",
+      "sha256": "84c9a6aeda1117f6714cfe431210ce79e5c261126658aa003b567e6b0307d770",
+      "size": 1426
+    }
+  ]
+}
